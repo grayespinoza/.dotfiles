@@ -1,6 +1,7 @@
 local mainMod = "SUPER"
 local closeWindowBind = hl.bind(mainMod .. " + C", hl.dsp.window.close())
 
+hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(
   mainMod .. " + M",
   hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
