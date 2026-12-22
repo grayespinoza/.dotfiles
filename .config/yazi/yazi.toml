@@ -5,7 +5,7 @@ show_symlink = true
 [opener]
 video = [{ run = "mpv %s", orphan = true, for = "unix" }]
 image = [{ run = "nsxiv %s", orphan = true, for = "unix" }]
-pdf   = [{ run = "zathura %s", orphan = true, for = "unix" }]
+pdf   = [{ run = "zathura-sandbox %s", orphan = true, for = "unix" }]
 edit  = [{ run = "nvim %s", block = true, for = "unix" }]
 
 [open]
